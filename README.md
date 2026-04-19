@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Aryan Singh 👋
 
-<!--
-**AryanSingh1803/AryanSingh1803** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE Graduate (Degree Awaited)  
+📊 Aspiring Data Analyst  
 
-Here are some ideas to get you started:
+I work with data to uncover insights, build dashboards, and solve real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Skills
+- SQL
+- Python (Pandas, NumPy)
+- Excel
+- Power BI
+
+## 📌 Featured Projects
+- 📊 Taiwan Bankruptcy Prediction (Power BI + Python)
+- 📈 Manchester United Stock Prediction (Python)
+
+## 🚀 Currently
+Actively seeking Data Analyst / Business Analyst roles  
+
+## 📫 Connect with me
+- LinkedIn: https://www.linkedin.com/in/aryansingh18/
